@@ -1,6 +1,4 @@
-# Time Series Analysis Using ARIMA
-# Author: Eddycollins Muthomi
-# Description: Time series analysis and forecasting using Kaggle temperature dataset
+
 
 import pandas as pd
 import matplotlib.pyplot as plt
